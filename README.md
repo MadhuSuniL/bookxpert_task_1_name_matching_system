@@ -89,7 +89,7 @@ This will start a local Streamlit server and open the **Name Matching System** i
 
 ---
 
-## 🧪 Sample Input & Output
+## Sample Input & Output
 
 ### Sample Input
 
@@ -115,7 +115,7 @@ Other Matches:
 
 ---
 
-## 🔄 Matching Logic
+## Matching Logic
 
 This project currently uses **RapidFuzz** for fuzzy string similarity.
 However, the logic can be easily swapped or extended using:
@@ -150,5 +150,6 @@ This will print the **directory structure** of the project.
 ---
 
 ## Conclusion
+
 
 This is a simple yet effective project that demonstrates how to combine **Streamlit** with **RapidFuzz** to build a lightweight **Name Matching System** with a professional UI and dataset-driven approach.
